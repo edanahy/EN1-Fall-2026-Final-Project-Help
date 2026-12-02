@@ -117,10 +117,7 @@ Every build is different, so expect to flip a direction or two. Check the two hu
 - No ball, no game, no score, no sounds.
 - **Classroom note:** the Beacon `PREFIX` (`"!F"`) is the "channel". If several groups run this in the same room, one hand-held hub would steer everyone's plates! Each group should pick a different prefix (in **both** files), like `"!K"`, `"!M"`. Don't pick two where one starts with the other (like `"!F"` and `"!F1"`).
 
-**Test status: Not yet tested on hardware.** The code was checked on a computer with pretend ("mock") hubs: the tilt numbers, swap/flip settings, LEFT-button leveling, motor directions, the speed/limit/ignore-tiny-changes settings, a two-motor pair, and "lost signal → back to level" all behaved as designed. The parts it is built from are tested on real hubs: Beacon/Scanner and `tilt_angles()` in spikecomm's `tilt_arrow` example, and `run_for_degrees` in the `wack-a-pirate` project. Not yet confirmed on a real hub:
-- **which way pitch and roll count as positive** (that's why the `FLIP_` settings exist),
-- **that a new `run_for_degrees` cleanly takes over from one that's still moving** (the plate is re-aimed up to 10 times a second),
-- `button.pressed(button.LEFT)` and `motor.stop(..., stop=motor.HOLD)` (taken from the SPIKE 3 docs).
+**Test status: Tested on two real SPIKE Prime hubs.** Tilting the hand-held hub (`handheld.py`) tilts the plate (`plate.py`, motor A front-back, motor B left-right) to match. **Not yet tried on hardware:** two motors on one axis (a motor pair). Your build may differ (which way your motors face, how you hold the hub), so expect to adjust a setting or two as described in section 5.
 
 ## 9. Troubleshooting
 
