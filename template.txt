@@ -1,0 +1,8 @@
+New project: <slug-or-name>
+Folder: <already created with starter files | please create it>
+
+Student idea: <1–3 sentences on what the student wants to build>
+Demo should show: <the one key integration or concept, e.g. “Arduino sensor data plotted live in Python”>
+Stack / constraints: <languages, hardware, APIs, OS, or “your choice, keep it beginner-friendly”>
+Out of scope: <what to leave for the student, e.g. “no styling, no database”>
+Notes: <anything else, e.g. “use the CSV in the folder”, “no paid APIs”>
